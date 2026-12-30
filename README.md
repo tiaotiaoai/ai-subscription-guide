@@ -17,12 +17,30 @@
 
 [全部 23 档费用表](prices.csv) · [核对商城现价](https://tiaotiaoai.cc/zh/prices) · [已付款，怎么查单？](order-help.md)
 
+## 购买与售后问答
+
+| 主题 | 常见问题 |
+| :--- | :--- |
+| [自助充值](self-service.md) | 付款后去哪里领卡密？怎么确认开通？ |
+| [Grok](grok-plus.md) | Plus 能用 Cursor 吗？X 蓝 V 怎么关联？哪档含 Grok Bot？ |
+| [ChatGPT](chatgpt.md) | Plus 没到期能升 Pro 吗？原订阅能退多少？ |
+| [Gemini](gemini.md) | Google One 没到期能充吗？家庭组和付款资料有什么要求？ |
+| [反重力 Antigravity](antigravity.md) | 扫码跳到短信编辑页怎么办？浏览器已登录，应用为什么还在等？ |
+| [Claude](claude-codex.md) | 成品号能保留原对话吗？首次登录失败怎么办？ |
+| [Codex](codex.md) | 周额度还剩 40% 为什么不能用？重置卡在哪看？ |
+| [查单与退款](order-help.md) | 订阅提前失效能退多少钱？找不到卡密怎么办？ |
+
+## 为什么商品页的价格和报价表不同？
+
+有些商品的多个规格共用一个购买页。比如 ChatGPT Pro 100 卡充，智利区月费 ¥700，菲律宾区 ¥720；Codex 页面有 6 档点数。结算总额取决于选中的规格、份数和付款方式。支持 USDT 的商品会在付款时显示折算金额。
+
+## 第一次自助充值，付款后怎么开通？
+
+[订单查询](https://tiaotiaoai.cc/zh/user/index/query)里有卡密和兑换入口。用本人账号登录，核对套餐和地区，提交兑换。到账后，订阅页会显示套餐和到期日。Claude 成品号领取新账号，Codex 点数余额在「设置 → 使用情况」中查看。[自助兑换步骤](self-service.md)
+
 ## 已有订阅能否续费或升级？
 
-- **Grok**：本期到期后可兑换下个月的订阅，四档均按整月出售。[X 蓝 V、Cursor 和 Grok Bot 权益](grok-plus.md)
-- **ChatGPT**：Plus 升 Pro 100 可用的方式取决于原付款渠道和地区。[卡充与 iOS 的费用处理](chatgpt.md)
-- **Gemini**：5TB 两档都属于个人订阅。已有 Google One 或试用会员的账号，需要等会员结束。[家庭组与付款资料要求](gemini.md)
-- **Claude 和 Codex**：Claude 成品号交付新账号，原对话留在旧账号。Codex 点数到账后，现有会员的到期日不变。[账号领取和点数核算](claude-codex.md)
+Grok 和 Google AI 的原会员到期后可兑换。ChatGPT Plus 同档续费也要等本期结束；升 Pro 100 时，同地区卡充或 iOS 覆盖是否适用，取决于[原订阅的付款渠道和地区](chatgpt.md)。
 
 ## 支付宝手续费怎么算？
 

@@ -1,6 +1,6 @@
 # Grok Plus 代充一个月多少钱？支付宝实付、X 蓝 V 和 Cursor
 
-**跳跳 AI 的 Grok Plus 代充 ¥52/月，支付宝预计实付 ¥53.46**，充到本人账号。已有会员可在本期到期后兑换。本店四档均按整月出售，不提供补差价升档或时长叠加。
+**跳跳 AI 的 Grok Plus 代充 ¥52/月，支付宝预计实付 ¥53.46**，充到本人账号。已有会员可在本期到期后兑换。
 
 [查看 Grok Plus 现价](https://tiaotiaoai.cc/zh/item/9) · [四档商品说明](https://tiaotiaoai.cc/zh/guides/grok-plus)
 
@@ -22,7 +22,7 @@
 
 [用实际结算金额计算差价](calculator.html)
 
-## Grok Plus、Premium、Super、Ultra 月费与用量
+## Grok 四档周额度差多少？哪些套餐含 Grok Bot？
 
 | 本店个人月付 | 商品价 | 支付宝预计实付 | 每周用量相对 Plus | Grok Bot |
 | :--- | ---: | ---: | ---: | :--- |
@@ -31,17 +31,27 @@
 | Super | ¥675 | ¥693.90 | 15 倍 | 含 |
 | Ultra | ¥1350 | ¥1387.80 | 50 倍 | 含 |
 
+Grok Bot 从 Premium 档起提供。Bot、Grok 和 Grok Build 内含的 Grok 模型共用每周额度。[官方套餐与用量](https://docs.grok.com/x-subscription/pricing)
+
 ### X 蓝 V 包含在 Plus 里吗？
 
-Plus 包含个人 X 账号的蓝色认证标记权益。关联账号后，蓝 V 的显示时间取决于 X 审核。Premium、Super 和 Ultra 包含完整的 X Premium+ 权益。[X 会员权益原文](https://docs.grok.com/x-subscription/x-premium)
+Plus 包含个人 X 账号的蓝色认证标记、创作者工具和更少广告。关联个人账号后，蓝 V 能否显示及生效时间取决于 X 审核。Premium、Super 和 Ultra 包含完整的 X Premium+ 权益。[X 会员权益原文](https://docs.grok.com/x-subscription/x-premium)
 
 ### Cursor 可以用哪些模型？
 
 Grok Build（Cursor）里的 Grok 模型和 Grok 共用每周额度。Plus 不含独立的 Cursor Pro 订阅，也不含 Claude、GPT 等第三方模型。Premium 及以上可用预付余额按量付费。[Grok Build 模型计费](https://docs.grok.com/build/agents-window/models-and-pricing)
 
+### 已有 X 和 Cursor 账号，怎么共用一份订阅？
+
+Grok 账号设置中可以关联个人 X 账号。符合条件的 Grok 和 Cursor 账号可以合并到同一个工作区，共用套餐和账单。合并无法撤销，确认页的账号邮箱、原订阅及扣款渠道需要逐项核对。[Grok 账号关联指南](https://docs.grok.com/x-subscription/unify-accounts)
+
+## Grok 能提前续费或补差价换档吗？
+
+本店四档按完整的一个月出售，不覆盖未到期的会员，也不提供补差价升级。比如当前 Plus 在月底到期，下一份 Plus 或 Premium 可在本期结束后兑换。
+
 ## 付款后在哪里兑换？
 
-[原订单](https://tiaotiaoai.cc/zh/user/index/query)里有卡密和兑换入口。用自己的账号登录兑换页，确认页面显示的账号、套餐与订单一致，提交兑换。开通结果和到期日可在 Grok 订阅页查看。密码和验证码由本人保管。
+[原订单](https://tiaotiaoai.cc/zh/user/index/query)里有卡密和兑换入口。本人登录兑换页，确认页面显示的账号和套餐与订单一致，提交兑换。开通结果以该账号订阅页显示的套餐名和到期日为准。状态未更新时，可在原订单核对兑换进度，无需重复购买。
 
 本店 Grok 订阅质保 30 天。订阅提前失效，经核实按剩余天数比例退款，不保封号。[订单状态与退款计算](order-help.md)
 
