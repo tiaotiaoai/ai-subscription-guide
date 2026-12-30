@@ -2,7 +2,7 @@
 
 **点数包增加余额，重置卡恢复适用额度。** 会员到期日不随这两项变化。下文的点数包购买和售后条件适用于跳跳 AI；额度刷新规则来自 OpenAI 帮助中心。
 
-[六档点数价格与支付宝实付](claude-codex.md#codex-点数充值和额度重置) · [商城 Codex 说明](https://tiaotiaoai.cc/zh/guides/codex)
+[六档点数包价格](claude-codex.md#codex-点数充值和额度重置) · [商城 Codex 说明](https://tiaotiaoai.cc/zh/guides/codex)
 
 ## 没有 ChatGPT 会员，能充 Codex 点数吗？
 

@@ -1,35 +1,17 @@
-# Grok Plus 代充一个月多少钱？支付宝实付、X 蓝 V 和 Cursor
+# Grok Plus 代充 ¥52/月：X 蓝 V、Cursor 和每周额度
 
-**跳跳 AI 的 Grok Plus 代充 ¥52/月，支付宝预计实付 ¥53.46**，充到本人账号。已有会员可在本期到期后兑换。
+跳跳 AI 的 Grok Plus 充到本人账号，每次开通 1 个月。Plus 可以在 Cursor（Grok Build）里使用 Grok 模型。X 蓝 V 需要关联个人 X 账号并通过审核。
 
-[查看 Grok Plus 现价](https://tiaotiaoai.cc/zh/item/9) · [四档商品说明](https://tiaotiaoai.cc/zh/guides/grok-plus)
-
-## ¥53.46 里包含哪些费用？
-
-2026 年 12 月 30 日，跳跳 AI 的支付宝手续费率为 2.8%。买一个月 Plus，手续费 ¥52 × 2.8% = ¥1.456，按分四舍五入为 ¥1.46。**单月合计 ¥52 + ¥1.46 = ¥53.46**，未选其他项目。
-
-## 和官网直接订阅相比，哪边便宜？
-
-[Grok 官方价格表](https://docs.grok.com/x-subscription/pricing)中，The X Subscription 个人 Plus 月付标价为 **US$8**，未含可能适用的销售税。两边价格相同时，含税费的每美元成本为 ¥53.46 ÷ 8 ≈ **¥6.68**。
-
-下表用三个假设金额说明差价。比较的是同款个人 Plus 的单月总支出，含税费和汇兑成本。
-
-| 官网月付折合人民币（举例） | 单月差价 |
-| :--- | :--- |
-| ¥52.00 | 官网少付 ¥1.46 |
-| ¥53.46 | 两边相同 |
-| ¥56.00 | 跳跳 AI 少付 ¥2.54 |
-
-[用实际结算金额计算差价](calculator.html)
+2026 年 12 月 30 日核对。[查看 Grok Plus 现价](https://tiaotiaoai.cc/zh/item/9) · [四档商品说明](https://tiaotiaoai.cc/zh/guides/grok-plus)
 
 ## Grok 四档周额度差多少？哪些套餐含 Grok Bot？
 
-| 本店个人月付 | 商品价 | 支付宝预计实付 | 每周用量相对 Plus | Grok Bot |
-| :--- | ---: | ---: | ---: | :--- |
-| Plus | ¥52 | ¥53.46 | 1 倍 | 不含 |
-| Premium | ¥213 | ¥218.96 | 4 倍 | 含 |
-| Super | ¥675 | ¥693.90 | 15 倍 | 含 |
-| Ultra | ¥1350 | ¥1387.80 | 50 倍 | 含 |
+| 个人套餐 | 月价 | 每周用量相对 Plus | Grok Bot |
+| :--- | ---: | ---: | :--- |
+| Plus | **¥52** | 1 倍 | 不含 |
+| Premium | ¥213 | 4 倍 | 含 |
+| Super | ¥675 | 15 倍 | 含 |
+| Ultra | ¥1350 | 50 倍 | 含 |
 
 Grok Bot 从 Premium 档起提供。Bot、Grok 和 Grok Build 内含的 Grok 模型共用每周额度。[官方套餐与用量](https://docs.grok.com/x-subscription/pricing)
 

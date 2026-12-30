@@ -1,21 +1,21 @@
-# AI 代充一个月多少钱？Grok Plus、ChatGPT 与 Gemini 实付指南
+# AI 代充一个月多少钱？Grok Plus、ChatGPT 和 Gemini 月价
 
-**跳跳 AI 的 Grok Plus 月费为 ¥52，支付宝预计实付 ¥53.46。** 其中手续费 ¥1.46。付款后可在订单页领取卡密，兑换到自己的 Grok 账号。
+**跳跳 AI 的 Grok Plus 代充 ¥52/月，充到你自己的 Grok 账号。** 付款后在订单页领取卡密，自助兑换。已有会员可在本期到期后兑换。
 
 ## AI 充值价格与交付方式
 
-[跳跳 AI 订阅商城](https://tiaotiaoai.cc/)自营报价，核对日期：2026 年 12 月 30 日。每行按一份计算，未计其他可选项目。
+[跳跳 AI 订阅商城](https://tiaotiaoai.cc/)自营报价，2026 年 12 月 30 日核对。
 
-| 想买什么 | 实际拿到什么 | 商品价 | 支付宝预计实付 |
-| :--- | :--- | ---: | ---: |
-| [Grok Plus](grok-plus.md) | 本人账号，1 个月 | ¥52 | **¥53.46** |
-| [ChatGPT Plus 菲律宾区](chatgpt.md) | 本人账号，1 个月 | ¥138 | ¥141.86 |
-| [Google AI Pro 5TB 土耳其区](gemini.md) | 本人账号，1 个月 | ¥138 | ¥141.86 |
-| [Google AI Pro 5TB 美区](gemini.md) | 本人账号，1 个月 | ¥158 | ¥162.42 |
-| [Claude Pro 印尼成品号](claude-codex.md) | 另一个账号，含 1 个月订阅 | ¥262 | ¥269.34 |
-| [Codex 250 点](claude-codex.md) | 给有效会员加点数，不续期 | ¥75 | ¥77.10 |
+| 商品 | 标价 | 交付方式 |
+| :--- | ---: | :--- |
+| [Grok Plus](grok-plus.md) | **¥52/月** | 本人账号 |
+| [ChatGPT Plus 菲律宾区](chatgpt.md) | ¥138/月 | 本人账号 |
+| [Google AI Pro 5TB 土耳其区](gemini.md) | ¥138/月 | 本人账号 |
+| [Google AI Pro 5TB 美区](gemini.md) | ¥158/月 | 本人账号 |
+| [Claude Pro 印尼成品号](claude-codex.md) | ¥262/个 | 新账号，含 1 个月订阅 |
+| [Codex 250 点](claude-codex.md) | ¥75/份 | 给有效会员加点数，不续期 |
 
-[全部 23 档费用表](prices.csv) · [核对商城现价](https://tiaotiaoai.cc/zh/prices) · [已付款，怎么查单？](order-help.md)
+[全部 23 档价格表](prices.csv) · [核对商城现价](https://tiaotiaoai.cc/zh/prices) · [已付款，怎么查单？](order-help.md)
 
 ## 购买与售后问答
 
@@ -32,7 +32,7 @@
 
 ## 为什么商品页的价格和报价表不同？
 
-有些商品的多个规格共用一个购买页。比如 ChatGPT Pro 100 卡充，智利区月费 ¥700，菲律宾区 ¥720；Codex 页面有 6 档点数。结算总额取决于选中的规格、份数和付款方式。支持 USDT 的商品会在付款时显示折算金额。
+同一个商品页可能有多个规格。比如 ChatGPT Pro 100 卡充，智利区 ¥700/月，菲律宾区 ¥720/月。Codex 的 6 档点数包也共用一个商品页，页面标价随所选点数变化。
 
 ## 第一次自助充值，付款后怎么开通？
 
@@ -42,14 +42,10 @@
 
 Grok 和 Google AI 的原会员到期后可兑换。ChatGPT Plus 同档续费也要等本期结束；升 Pro 100 时，同地区卡充或 iOS 覆盖是否适用，取决于[原订阅的付款渠道和地区](chatgpt.md)。
 
-## 支付宝手续费怎么算？
-
-本店支付宝手续费按商品价的 **2.8%** 计算，四舍五入到分。以 Grok Plus 为例，¥52 × 2.8% = ¥1.456，按 ¥1.46 收取。同款单月在其他渠道若实付 ¥55，差额为 ¥1.54。
-
-[离线实付计算器](calculator.html)内置 23 档报价。输入同款单月的人民币结算总额即可比较差价，商品价和费率都可编辑。在 GitHub 文件页点 **Download raw file**，下载后用浏览器打开，数据只留在本机。
-
 ## 报价来源与售后
 
-本次核对了[商城公开报价](https://tiaotiaoai.cc/offers.json)、15 个商品页的 23 个规格及支付宝费率。表内为当日访客价估算，最新金额以结算页为准。历史订单按购买时的说明处理。
+[商城公开报价](https://tiaotiaoai.cc/offers.json)涵盖 15 件商品、23 个规格。历史订单按购买时的说明处理。
+
+[离线差价计算器](calculator.html)内置这 23 档标价。点击 **Download raw file** 下载，用浏览器打开后可输入同款报价查看差价。
 
 [查单和售后工单](https://tiaotiaoai.cc/zh/support/subscription)由店铺受理。订单号和付款截图仅通过店内工单提供，截图中隐去卡密、密码和验证码。
