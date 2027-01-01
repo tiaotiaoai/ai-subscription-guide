@@ -30,6 +30,7 @@
 | [Gemini](gemini.md) | Google One 没到期能充吗？家庭组和付款资料有什么要求？ |
 | [反重力 Antigravity](antigravity.md) | 扫码后要发短信吗？剩余额度在哪看，什么时候重置？ |
 | [Claude](claude-codex.md) | 成品号能保留原对话吗？首次登录失败怎么办？ |
+| [Meta Muse](muse.md) | 10 亿 Token 能给原账号充值吗？首次登录、收验证码和换绑邮箱各用哪个地址？ |
 | [Codex](codex.md) | 周额度还剩 40% 为什么不能用？重置卡在哪看？ |
 | [API 充值](api.md) | 买了 Plus 还要充 API 吗？Base URL 怎么填？ |
 | [查单与退款](order-help.md) | 订阅提前失效能退多少钱？找不到卡密怎么办？ |
@@ -40,7 +41,7 @@
 
 ## 第一次自助充值，付款后怎么开通？
 
-[订单查询](https://tiaotiaoai.cc/zh/user/index/query)里有卡密和兑换入口。用本人账号登录，核对套餐和地区，提交兑换。到账后，订阅页会显示套餐和到期日。Claude 和 Muse 成品号交付新账号。Muse 首次登录使用订单交付的邮箱。Codex 点数余额在「设置 → 使用情况」中查看。[自助兑换步骤](self-service.md)
+[订单查询](https://tiaotiaoai.cc/zh/user/index/query)里有卡密和兑换入口。用本人账号登录，核对套餐和地区，提交兑换。到账后，订阅页会显示套餐和到期日。Claude 和 Muse 成品号交付新账号。[Muse 首次登录](muse.md)用发货邮箱，换绑时的验证码发到新邮箱。Codex 点数余额在「设置 → 使用情况」中查看。[自助兑换步骤](self-service.md)
 
 ## 已有订阅能否续费或升级？
 
