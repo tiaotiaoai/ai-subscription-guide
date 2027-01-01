@@ -2,6 +2,8 @@
 
 跳跳 AI 的 **ChatGPT Plus 菲律宾区 ¥138/月**，充到本人账号。Pro 100、200、500 是套餐名称，对应的人民币月价见下表。
 
+[GPT 降智怎么测？](chatgpt-quality-test.md) · [模型和工具用不了，怎么恢复或申诉？](chatgpt-support.md)
+
 ## ChatGPT Plus 和 Pro 月价
 
 2027 年 1 月 1 日核价。

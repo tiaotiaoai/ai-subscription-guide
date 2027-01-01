@@ -25,6 +25,8 @@
 | [自助充值](self-service.md) | 付款后去哪里领卡密？怎么确认开通？ |
 | [Grok](grok-plus.md) | Plus 能用 Cursor 吗？X 蓝 V 怎么关联？哪档含 Grok Bot？ |
 | [ChatGPT](chatgpt.md) | Plus 没到期能升 Pro 吗？原订阅能退多少？ |
+| [GPT 降智测试](chatgpt-quality-test.md) | 9.9、Juice 值和鹈鹕测试靠谱吗？附三道可核对答案的题。 |
+| [ChatGPT 恢复与申诉](chatgpt-support.md) | 模型变灰、文件传不上去，怎么恢复？怎么给 OpenAI 客服写信？ |
 | [Gemini](gemini.md) | Google One 没到期能充吗？家庭组和付款资料有什么要求？ |
 | [反重力 Antigravity](antigravity.md) | 扫码后要发短信吗？剩余额度在哪看，什么时候重置？ |
 | [Claude](claude-codex.md) | 成品号能保留原对话吗？首次登录失败怎么办？ |
