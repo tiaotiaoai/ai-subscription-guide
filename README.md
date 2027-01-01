@@ -1,10 +1,10 @@
 # AI 代充一个月多少钱？Grok Plus、ChatGPT 和 Gemini 月价
 
-**跳跳 AI 的 Grok Plus 代充 ¥52/月，充到你自己的 Grok 账号。** 付款后在订单页领取卡密，自助兑换。已有会员可在本期到期后兑换。
+**[Grok Plus 代充 ¥52/月](https://tiaotiaoai.cc/zh/item/9)，充到你自己的 Grok 账号。** Plus 支持在 Cursor 里使用 Grok 模型。需要 Grok Bot，可选 Premium 或更高档。[四档月价与每周额度](grok-plus.md)
 
 ## AI 充值价格与交付方式
 
-[跳跳 AI 订阅商城](https://tiaotiaoai.cc/)自营报价，2026 年 12 月 30 日核对。
+[跳跳 AI 订阅商城](https://tiaotiaoai.cc/)自营报价，2027 年 1 月 1 日核价。
 
 | 商品 | 标价 | 交付方式 |
 | :--- | ---: | :--- |
@@ -13,9 +13,10 @@
 | [Google AI Pro 5TB 土耳其区](gemini.md) | ¥138/月 | 本人账号 |
 | [Google AI Pro 5TB 美区](gemini.md) | ¥158/月 | 本人账号 |
 | [Claude Pro 印尼成品号](claude-codex.md) | ¥262/个 | 新账号，含 1 个月订阅 |
+| [Muse 10 亿 Token 成品号](https://tiaotiaoai.cc/zh/item/13) | ¥12/个 | 新账号，订单内领取 |
 | [Codex 250 点](claude-codex.md) | ¥75/份 | 给有效会员加点数，不续期 |
 
-[全部 23 档价格表](prices.csv) · [核对商城现价](https://tiaotiaoai.cc/zh/prices) · [已付款，怎么查单？](order-help.md)
+[全部 24 档价格表](prices.csv) · [核对商城现价](https://tiaotiaoai.cc/zh/prices) · [已付款，怎么查单？](order-help.md)
 
 ## 购买与售后问答
 
@@ -25,9 +26,10 @@
 | [Grok](grok-plus.md) | Plus 能用 Cursor 吗？X 蓝 V 怎么关联？哪档含 Grok Bot？ |
 | [ChatGPT](chatgpt.md) | Plus 没到期能升 Pro 吗？原订阅能退多少？ |
 | [Gemini](gemini.md) | Google One 没到期能充吗？家庭组和付款资料有什么要求？ |
-| [反重力 Antigravity](antigravity.md) | 扫码跳到短信编辑页怎么办？浏览器已登录，应用为什么还在等？ |
+| [反重力 Antigravity](antigravity.md) | 扫码后要发短信吗？剩余额度在哪看，什么时候重置？ |
 | [Claude](claude-codex.md) | 成品号能保留原对话吗？首次登录失败怎么办？ |
 | [Codex](codex.md) | 周额度还剩 40% 为什么不能用？重置卡在哪看？ |
+| [API 充值](api.md) | 买了 Plus 还要充 API 吗？Base URL 怎么填？ |
 | [查单与退款](order-help.md) | 订阅提前失效能退多少钱？找不到卡密怎么办？ |
 
 ## 为什么商品页的价格和报价表不同？
@@ -36,7 +38,7 @@
 
 ## 第一次自助充值，付款后怎么开通？
 
-[订单查询](https://tiaotiaoai.cc/zh/user/index/query)里有卡密和兑换入口。用本人账号登录，核对套餐和地区，提交兑换。到账后，订阅页会显示套餐和到期日。Claude 成品号领取新账号，Codex 点数余额在「设置 → 使用情况」中查看。[自助兑换步骤](self-service.md)
+[订单查询](https://tiaotiaoai.cc/zh/user/index/query)里有卡密和兑换入口。用本人账号登录，核对套餐和地区，提交兑换。到账后，订阅页会显示套餐和到期日。Claude 和 Muse 成品号交付新账号。Muse 首次登录使用订单交付的邮箱。Codex 点数余额在「设置 → 使用情况」中查看。[自助兑换步骤](self-service.md)
 
 ## 已有订阅能否续费或升级？
 
@@ -44,8 +46,8 @@ Grok 和 Google AI 的原会员到期后可兑换。ChatGPT Plus 同档续费也
 
 ## 报价来源与售后
 
-[商城公开报价](https://tiaotiaoai.cc/offers.json)涵盖 15 件商品、23 个规格。历史订单按购买时的说明处理。
+[商城公开报价](https://tiaotiaoai.cc/offers.json)涵盖 16 件商品、24 个规格。历史订单按购买时的说明处理。
 
-[离线差价计算器](calculator.html)内置这 23 档标价。点击 **Download raw file** 下载，用浏览器打开后可输入同款报价查看差价。
+[离线差价计算器](calculator.html)内置这 24 档标价。点击 **Download raw file** 下载，用浏览器打开后可输入同款报价查看差价。
 
 [查单和售后工单](https://tiaotiaoai.cc/zh/support/subscription)由店铺受理。订单号和付款截图仅通过店内工单提供，截图中隐去卡密、密码和验证码。

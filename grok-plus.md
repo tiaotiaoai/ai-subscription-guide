@@ -1,17 +1,17 @@
 # Grok Plus 代充 ¥52/月：X 蓝 V、Cursor 和每周额度
 
-跳跳 AI 的 Grok Plus 充到本人账号，每次开通 1 个月。Plus 可以在 Cursor（Grok Build）里使用 Grok 模型。X 蓝 V 需要关联个人 X 账号并通过审核。
+跳跳 AI 的 Grok Plus 充到本人账号，每次开通 1 个月。**Plus 已含 Cursor（Grok Build）里的 Grok 模型。** Grok Bot 从 Premium 起提供。Premium 每月 ¥213，比 Plus 多 ¥161，周额度是 Plus 的 4 倍。
 
-2026 年 12 月 30 日核对。[查看 Grok Plus 现价](https://tiaotiaoai.cc/zh/item/9) · [四档商品说明](https://tiaotiaoai.cc/zh/guides/grok-plus)
+2027 年 1 月 1 日核价。[查看 Grok Plus 现价](https://tiaotiaoai.cc/zh/item/9) · [四档商品说明](https://tiaotiaoai.cc/zh/guides/grok-plus)
 
 ## Grok 四档周额度差多少？哪些套餐含 Grok Bot？
 
 | 个人套餐 | 月价 | 每周用量相对 Plus | Grok Bot |
 | :--- | ---: | ---: | :--- |
-| Plus | **¥52** | 1 倍 | 不含 |
-| Premium | ¥213 | 4 倍 | 含 |
-| Super | ¥675 | 15 倍 | 含 |
-| Ultra | ¥1350 | 50 倍 | 含 |
+| [Plus](https://tiaotiaoai.cc/zh/item/9) | **¥52** | 1 倍 | 不含 |
+| [Premium](https://tiaotiaoai.cc/zh/item/10) | ¥213 | 4 倍 | 含 |
+| [Super](https://tiaotiaoai.cc/zh/item/11) | ¥675 | 15 倍 | 含 |
+| [Ultra](https://tiaotiaoai.cc/zh/item/12) | ¥1350 | 50 倍 | 含 |
 
 Grok Bot 从 Premium 档起提供。Bot、Grok 和 Grok Build 内含的 Grok 模型共用每周额度。[官方套餐与用量](https://docs.grok.com/x-subscription/pricing)
 

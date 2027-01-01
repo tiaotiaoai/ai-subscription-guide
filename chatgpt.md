@@ -4,18 +4,20 @@
 
 ## ChatGPT Plus 和 Pro 月价
 
-2026 年 12 月 30 日核对。
+2027 年 1 月 1 日核价。
 
 | 套餐 | 版本或地区 | 月价 |
 | :--- | :--- | ---: |
-| Plus | 菲律宾 | ¥138 |
-| Pro 100 卡充 | 智利 | ¥700 |
-| Pro 100 卡充 | 菲律宾 | ¥720 |
-| Pro 100 iOS | 覆盖升级 | ¥730 |
-| Pro 200 | 智利 | ¥1380 |
-| Pro 200 | 菲律宾 | ¥1200 |
-| Pro 500 | 智利 | ¥3280 |
-| Pro 500 | 菲律宾 | ¥3380 |
+| [Plus](https://tiaotiaoai.cc/zh/item/2) | 菲律宾 | ¥138 |
+| [Pro 100 卡充](https://tiaotiaoai.cc/zh/item/3) | 智利 | ¥700 |
+| [Pro 100 卡充](https://tiaotiaoai.cc/zh/item/3) | 菲律宾 | ¥720 |
+| [Pro 100 iOS](https://tiaotiaoai.cc/zh/item/21) | 覆盖升级 | ¥730 |
+| [Pro 200](https://tiaotiaoai.cc/zh/item/4) | 智利 | ¥1380 |
+| [Pro 200](https://tiaotiaoai.cc/zh/item/4) | 菲律宾 | ¥1200 |
+| [Pro 500](https://tiaotiaoai.cc/zh/item/8) | 智利 | ¥3280 |
+| [Pro 500](https://tiaotiaoai.cc/zh/item/8) | 菲律宾 | ¥3380 |
+
+Pro 100、200、500 卡充每档各有一个商品页。选中智利或菲律宾，页面就会显示对应的月价。
 
 ## ChatGPT Plus 能用支付宝充值吗？付款后怎么开通？
 

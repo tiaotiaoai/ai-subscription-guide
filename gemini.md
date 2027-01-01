@@ -4,12 +4,14 @@
 
 | 个人套餐 | 地区 | 月价 |
 | :--- | :--- | ---: |
-| Google AI Pro 5TB | 土耳其 | ¥138 |
-| Google AI Pro 5TB | 美国 | ¥158 |
-| Gemini Ultra 5X | 日本 | ¥700 |
-| Gemini Ultra 20X | 美国 | ¥1500 |
+| [Google AI Pro 5TB](https://tiaotiaoai.cc/zh/item/32) | 土耳其 | ¥138 |
+| [Google AI Pro 5TB](https://tiaotiaoai.cc/zh/item/31) | 美国 | ¥158 |
+| [Gemini Ultra 5X](https://tiaotiaoai.cc/zh/item/33) | 日本 | ¥700 |
+| [Gemini Ultra 20X](https://tiaotiaoai.cc/zh/item/36) | 美国 | ¥1500 |
 
-2026 年 12 月 30 日核对。[查看最新价格和开通条件](https://tiaotiaoai.cc/zh/guides/google-ai-pro)
+2027 年 1 月 1 日核价。[查看最新价格和开通条件](https://tiaotiaoai.cc/zh/guides/google-ai-pro)
+
+[5TB 月卡和兑换链接差在哪？64 条报价对照（2026 年 12 月）](https://tiaotiaoai.cc/zh/research/gemini-5tb-20261228)
 
 ## 5TB、5X 和 20X 各指什么？
 

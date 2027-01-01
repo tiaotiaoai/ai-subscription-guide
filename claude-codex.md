@@ -4,7 +4,7 @@
 
 ## Claude Pro 成品号交付什么？
 
-印尼 Claude Pro 成品号 **¥262/个**，含 1 个月 Pro 订阅。原账号的聊天记录和订阅不会转移到新账号。这款商品不提供原号续费。[Claude 领取说明](https://tiaotiaoai.cc/zh/guides/claude)
+[印尼 Claude Pro 成品号](https://tiaotiaoai.cc/zh/item/38) **¥262/个**，含 1 个月 Pro 订阅。原账号的聊天记录和订阅不会转移到新账号。这款商品不提供原号续费。[Claude 领取说明](https://tiaotiaoai.cc/zh/guides/claude)
 
 ### 购买印尼区 Claude Pro 需要准备什么？
 
@@ -24,7 +24,7 @@
 
 本店点数包要求账号已有有效的 Go、Plus 或 Pro 等订阅。充值后会员档位和到期日保持不变。
 
-2026 年 12 月 30 日核对，每份点数包的标价如下。
+2027 年 1 月 1 日核价。[六档点数包](https://tiaotiaoai.cc/zh/item/37)共用一个商品页，按份计价。
 
 | 一次性点数 | 商品价 |
 | ---: | ---: |
